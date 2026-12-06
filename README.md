@@ -17,7 +17,11 @@ Open a folder of stems and play them all in perfect sync.
 - Integrity check: finds silent, clipped, unreadable or too short files and mismatched sample rates
 
 ### Send to a friend
-Send the track you're listening to straight into a friend's Stillwave: they share their receive code, you type it in and press Send. They get a "… sent you" prompt and save it to the Desktop. Files are encrypted on your computer, so nobody in between can listen. Up to 200 MB.
+Send the track you're listening to straight into a friend's Stillwave: they share their receive code, you type it in and press Send. They get a "… sent you" prompt showing the file type and length, and save it to the Desktop. Files are encrypted on your computer, so nobody in between can listen. Up to 200 MB.
+- **Chat**: pair with a friend using a shared 4-digit PIN, then write to each other right inside Stillwave. Messages are encrypted end to end.
+
+### Slow Down
+Mark a part of the track and play it slower or faster, from 50 % to 150 %, like a tape: tempo and pitch move together. The resampling is studio quality. Loop the slowed part to learn or check it, and save the result as a new file.
 
 ### Cover art by drag and drop
 Drop a picture onto the player, from a folder or straight from a browser. It becomes the track's cover and is written into the file's metadata. Your other tags stay as they were, and the audio isn't re-encoded.
@@ -34,7 +38,7 @@ Title, artist, key and BPM are written into the file's tags.
 - **Trim** without re-encoding, keeping tags, cover and notes (FLAC and M4A: Mac only)
 - **Fades** in and out with four curves, written into the file
 - **Mono button** to check how the mix sounds in mono
-- **Loudness (LUFS)** of the whole track
+- **Loudness (LUFS)** of the whole track, plus the current value while playing
 - **Detailed stereo waveform**: left channel on top, right below, with zoom
 - **Gapless loop** of the whole track or the part you're trimming
 - **Precise volume** in 0.1 dB steps
