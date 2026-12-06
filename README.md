@@ -16,6 +16,9 @@ Open a folder of stems and play them all in perfect sync.
 - A waveform and peak level for every stem
 - Integrity check: finds silent, clipped, unreadable or too short files and mismatched sample rates
 
+### Send to a friend
+Send the track you're listening to straight into a friend's Stillwave: they share their receive code, you type it in and press Send. They get a "… sent you" prompt and save it to the Desktop. Files are encrypted on your computer, so nobody in between can listen. Up to 200 MB.
+
 ### Cover art by drag and drop
 Drop a picture onto the player, from a folder or straight from a browser. It becomes the track's cover and is written into the file's metadata. Your other tags stay as they were, and the audio isn't re-encoded.
 
